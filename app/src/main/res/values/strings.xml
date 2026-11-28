@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScrollCap</string>
+    <string name="accessibility_service_description">ScrollCap counts your Instagram Reels and YouTube Shorts scrolls locally on-device. No data ever leaves your phone.</string>
+</resources>
